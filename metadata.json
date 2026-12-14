@@ -1,0 +1,6 @@
+{
+  "name": "ScamReport",
+  "description": "A community scam-awareness platform with fictional sample reports, search, category filters, reporting preview, and practical payment safety tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
